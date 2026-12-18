@@ -3,14 +3,30 @@
     <channel>
         <title>RebotaPelota</title>
         <item>
+            <title>1.2.0</title>
+            <pubDate>Fri, 18 Dec 2026 10:33:10 +0100</pubDate>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<li>Nuevo: las pelotas usan todos tus monitores y pasan de uno a otro.</li>
+<li>Nuevo: la gravedad también puede apuntar a las esquinas.</li>
+<li>Arreglado: con gravedad cero, las pelotas se quedaban pegadas a los bordes en vez de rebotar.</li>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota-1.2.0.dmg" length="6616428" type="application/octet-stream" sparkle:edSignature="hf3Pq6PpD+OlK5kL2nYJpGPRxEd8vvLho3FTgUAqPvcri7m8gAvB14L40mTN+NF9nA2y45vtYELfBycH2XtMAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota33-23.delta" sparkle:deltaFrom="23" length="222046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NwizdYV8dqyBju35DaKBxxosgtypIe9jJqTEV4HbIW9d8nxGZr9JpSLWGTY5OvQvsrZ7KibrZgv+MqWq2g8lAA=="/>
+                <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota33-21.delta" sparkle:deltaFrom="21" length="224214" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QNkMBQsb4LVeBkqlBDRd+BAskP/50ppCT7qYc8EjmOQwtJy+4QgG45Y06DKX0Ehz0trmX50Q3WTETWsZ68D2Bw=="/>
+                <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota33-19.delta" sparkle:deltaFrom="19" length="223618" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="p02/ndeifutiGxVHYrR1ZSSUznC3xogzAAS0JWQa6HnYS75fSsXMCcWNYQE/tU9E/TWh3xHCWppsu7780yTVAg=="/>
+                <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota33-17.delta" sparkle:deltaFrom="17" length="758446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qSyt1HjAkZoUevr2OA9cjyl3ykMydvDPDVFse7R72EYpwccjNdtJHuLcTs56de+pru+02vdnOnYISs1jl7MTCQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota33-14.delta" sparkle:deltaFrom="14" length="1077190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0HS9RSyEq0CRpJXydwML8BiK9KOaYoGl6XY2kYdHk07RnP9M1FXVdKtuB0O3pumLpP4JSEaSPBAkp4aoi12tAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.3</title>
             <pubDate>Wed, 02 Dec 2026 17:55:35 +0100</pubDate>
             <sparkle:version>23</sparkle:version>
             <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<li>Arreglado: al cambiar la dirección de la gravedad, algunas pelotas se movían muy lento hasta que las tocabas. Ahora todas reaccionan al instante.</li>
-<li>Arreglado: con muchas pelotas apiladas, alguna podía salirse de la pantalla.</li>
-]]></description>
             <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota-1.1.3.dmg" length="6315460" type="application/octet-stream" sparkle:edSignature="pAnYE+dl6XpMH22BGSWUJ4hCMq/XmlWmgs76yDWsVg8oKPxkCIntgDcAyyHxInahZnJZ2LcEWEsd356X2UFPBg=="/>
             <sparkle:deltas>
                 <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota23-21.delta" sparkle:deltaFrom="21" length="47322" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S9x4TwfF7W+jb1wVQSCmi6OFe5CcyDxgDeTihFXVcOqHmWycjRxSrUVAXafDSGzHPJUeSZP5migw31oJJIj6AQ=="/>
@@ -33,20 +49,6 @@
                 <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota21-14.delta" sparkle:deltaFrom="14" length="943854" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6+9SGVrOEK8rLTAIe15rGucjtvCtpGpOzx7pAvE2r0MbBrxYhVrVeITmgCMC26wET2f7jer+lKd8ZK91d0XPCg=="/>
                 <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota21-11.delta" sparkle:deltaFrom="11" length="1432914" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rwBYj8nUltWHiHOMM18P8hCBcDI6mq7sXEGgI2Y6LOtTXsvc0V4ivFWOUO+i9CCWhYJFiUcBZf9GYKdCTwWCCg=="/>
                 <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota21-9.delta" sparkle:deltaFrom="9" length="2552882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ItN22wUsfWRzpegn7o5aPh84qYLjsTUwfYfsXLAIDR4twHMjsrmqwAETDCd8jKGyZJ6w7OwMqF5MnSen0iXaDw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.1.1</title>
-            <pubDate>Tue, 24 Nov 2026 11:22:06 +0100</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota-1.1.1.dmg" length="6468860" type="application/octet-stream" sparkle:edSignature="jXgqV4U7XAlHXAlLwA5/qly4VdS64quEJpWnHv8Lsuf87KPaXYYHwOGIGsyAlQmm3PJYYMyggY/D9tqSDf0WDQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota19-17.delta" sparkle:deltaFrom="17" length="595518" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RdBuf+kqhqWKhuPSJxz6QMilKx1O2muhAZpP79SIveN8U3vcbImWG82InWKIZ6VTwG5kyKa36gPNS3RKKTs6AA=="/>
-                <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota19-14.delta" sparkle:deltaFrom="14" length="943254" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="g+B4i3YPEB8ULhLRWHFW6R+RJ2PN8xIRrCfUmC8JKgCh9iETB7Kr2obLrv2HaDuQkojdvfSqX7pmxNc2dRLJBg=="/>
-                <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota19-11.delta" sparkle:deltaFrom="11" length="1432662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="M2guxgYKKImw9mcp8AQ2OwJiSa9icVWJeBAV43ZD70m0uoBUl9KmUGcEBvX6X20dNAZuj6SHAdnhIAsrji/UCQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/zaba-la/rebotapelota-releases/main/RebotaPelota19-9.delta" sparkle:deltaFrom="9" length="2552978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="941872" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xyV+q3iePEKzJlIIraHi3svbIVYL0vHg31T/LlSSQgOvIi2qizw/c+CMbKh0UD5LMhSOnry9Z3kSiO2H9zk7Cg=="/>
             </sparkle:deltas>
         </item>
     </channel>
